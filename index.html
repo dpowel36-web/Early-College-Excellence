@@ -158,3 +158,116 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .hero-tagline p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 650px;
+    }
+
+    .hero-tagline strong {
+      color: var(--gold-champagne);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--gold-champagne);
+      color: var(--navy-darker);
+      text-decoration: none;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gold-light);
+    }
+
+    .btn-secondary {
+      border: 1.5px solid var(--gold-champagne);
+      color: var(--white);
+      text-decoration: none;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(214, 179, 106, 0.15);
+      color: var(--gold-light);
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 960px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--navy-darker);
+        padding: 1.25rem 2rem;
+        border-bottom: 2px solid var(--gold-champagne);
+        align-items: flex-start;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="navbar">
+    <a href="#home" class="nav-brand">
+      <img src="logo-white.png" alt="Early College Excellence Logo" />
+      <div class="nav-brand-text">
+        <span class="nav-brand-title">Early College</span>
+        <span class="nav-brand-sub">EXCELLENCE HUB</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#academics">Academics &amp; Pathways</a></li>
+      <li><a href="#student-hub">Student Hub</a></li>
+      <li><a href="#campus-transit">Campus &amp; Transit</a></li>
+      <li><a href="#parents-admissions">Parents &amp; Admissions</a></li>
+      <li><a href="#support">Support</a></li>
+      <li><a href="#portals" class="btn-portal">Quick Portals</a></li>
+    </ul>
+  </header>
+
+  <!-- ================= HERO BANNER ================= -->
+  <section id="home" class="hero-section">
+    <div class="hero-banner-wrapper">
+      <img src="header-banner.jpg" alt="Early College Excellence Campus Banner" />
+    </div>
+
+    <div class="hero-action-bar">
+      <div class="hero-tagline">
+        <p><strong>Empowering Scholars • Accelerating Futures:</strong> Your centralized hub for high school &amp; college pathways, daily schedules, campus transit, and family resources.</p>
+      </div>
+      <div class="hero-buttons">
+        <a href="#academics" class="btn-primary">Explore Pathways</a>
+        <a href="#student-hub
